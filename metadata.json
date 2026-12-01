@@ -1,0 +1,6 @@
+{
+  "name": "Para Luciana · Calendario de Adviento",
+  "description": "Calendario de Adviento interactivo y romántico de diciembre en tonos celestes para Luciana, con 24 sorpresas diarias, sonidos navideños, notificaciones e historial.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
