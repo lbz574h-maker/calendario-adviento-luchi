@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #320912;
+    color: #fdf6ec;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.christmas-backdrop {
+  background:
+    radial-gradient(circle at 18% 12%, rgba(212, 175, 55, 0.16) 0%, transparent 42%),
+    radial-gradient(circle at 85% 22%, rgba(22, 101, 52, 0.24) 0%, transparent 46%),
+    radial-gradient(circle at 50% 85%, rgba(153, 27, 27, 0.28) 0%, transparent 55%),
+    linear-gradient(175deg, #2d0810 0%, #430d19 42%, #24070e 100%);
+}
+
+.candy-stripe-pattern {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0.12) 10px,
+    transparent 10px,
+    transparent 20px
+  );
+}
+
+.gold-shimmer-pattern {
+  background-image: radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.35), transparent 55%),
+    linear-gradient(135deg, #c99a3b 0%, #e7c672 48%, #b88428 100%);
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 12s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow {
+    animation: none;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #24070e;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7c2d3b;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c99a3b;
+}
